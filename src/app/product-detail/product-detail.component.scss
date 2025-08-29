@@ -1,0 +1,5 @@
+mat-card img {
+  max-width: 150px;
+  max-height: 150px;
+  object-fit: contain; // изображение вписывается в рамку без обрезки
+}

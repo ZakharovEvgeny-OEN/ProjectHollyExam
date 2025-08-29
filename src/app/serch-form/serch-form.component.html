@@ -1,0 +1,8 @@
+<form [formGroup]="searchForm" (ngSubmit)="onSubmit()">
+ 
+  <mat-form-field>
+    <mat-label>Поиск по ID</mat-label>
+    <input matInput formControlName="query" placeholder="Введите ID">
+  </mat-form-field>
+  <button mat-raised-button color="primary" type="submit">Найти</button>
+</form>

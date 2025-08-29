@@ -1,0 +1,15 @@
+
+<app-serch-form (search)="onSearch($event)"></app-serch-form>
+
+<div *ngIf="product">
+  <mat-card [highlightId]="searchId!" [productId]="product.id">
+    <mat-card-header>
+      <mat-card-title>{{ product.name | capitalize }}</mat-card-title>
+      <mat-card-subtitle>ID: {{ product.id }}</mat-card-subtitle>
+    </mat-card-header>
+    <img mat-card-image src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkqAa4nQ1AIvSj2G0sFVQESIJq-SbvmjNJvw&s" alt="{{ product.name }}">
+    <mat-card-content>
+      <p>{{ product.description }}</p>
+    </mat-card-content>
+  </mat-card>
+</div>
